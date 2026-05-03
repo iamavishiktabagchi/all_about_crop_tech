@@ -1,0 +1,77 @@
+.pesticide-success-container {
+  min-height: 100vh;
+  max-width: 480px;
+  margin: 0 auto;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.pesticide-success-header {
+  background: #0f5132;
+  padding: 12px 15px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.pesticide-success-back {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 0;
+}
+
+.pesticide-success-title {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.pesticide-success-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.pesticide-success-icon {
+  font-size: 100px;
+  margin-bottom: 18px;
+}
+
+.pesticide-success-message {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f5132;
+  margin: 0 0 8px 0;
+}
+
+.pesticide-success-subtitle {
+  font-size: 14px;
+  color: #666;
+  margin: 0 0 30px 0;
+}
+
+.pesticide-success-done-btn {
+  background: #0f5132;
+  color: #fff;
+  border: none;
+  padding: 12px 40px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.pesticide-success-done-btn:hover {
+  background: #0d4229;
+}

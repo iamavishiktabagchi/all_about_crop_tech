@@ -1,0 +1,159 @@
+.pesticide-home-container {
+  min-height: 100vh;
+  max-width: 480px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 15px;
+  padding-bottom: 70px;
+  box-sizing: border-box;
+}
+
+.pesticide-home-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.pesticide-back-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 0;
+  color: #0f5132;
+}
+
+.pesticide-home-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f5132;
+  margin: 0;
+}
+
+.pesticide-search-box {
+  margin-bottom: 20px;
+}
+
+.pesticide-search-input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.pesticide-search-input:focus {
+  border-color: #0f5132;
+}
+
+.pesticide-crop-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.pesticide-crop-item {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  padding: 12px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  border: 1px solid #f0f0f0;
+}
+
+.pesticide-crop-item:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}
+
+.pesticide-crop-img {
+  width: 45px;
+  height: 45px;
+  border-radius: 8px;
+  object-fit: cover;
+  margin-right: 12px;
+}
+
+.pesticide-crop-name {
+  flex: 1;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.pesticide-crop-arrow {
+  font-size: 16px;
+  color: #0f5132;
+}
+
+.pesticide-or-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.pesticide-or-line {
+  flex: 1;
+  height: 1px;
+  background: #ddd;
+}
+
+.pesticide-or-text {
+  font-size: 14px;
+  font-weight: 600;
+  color: #666;
+}
+
+.pesticide-camera-section {
+  background: #0f5132;
+  border-radius: 12px;
+  padding: 30px 20px;
+  text-align: center;
+  color: #fff;
+}
+
+.pesticide-camera-icon {
+  font-size: 50px;
+  margin-bottom: 12px;
+}
+
+.pesticide-camera-text {
+  font-size: 14px;
+  margin: 0;
+}
+
+.pesticide-bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: 480px;
+  width: 100%;
+  background: #fff;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0;
+  border-top: 1px solid #ddd;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.pesticide-nav-item {
+  text-align: center;
+  font-size: 11px;
+  color: #666;
+  cursor: pointer;
+  line-height: 1.4;
+}
+
+.pesticide-nav-item.active {
+  color: #0f5132;
+  font-weight: 600;
+}

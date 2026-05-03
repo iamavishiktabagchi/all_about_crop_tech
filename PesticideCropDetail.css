@@ -1,0 +1,148 @@
+.pesticide-detail-container {
+  min-height: 100vh;
+  max-width: 480px;
+  margin: 0 auto;
+  background: #fff;
+  padding-bottom: 70px;
+  box-sizing: border-box;
+}
+
+.pesticide-detail-header {
+  background: #0f5132;
+  padding: 12px 15px;
+  display: flex;
+  align-items: center;
+}
+
+.pesticide-detail-back {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 0;
+}
+
+.pesticide-detail-hero {
+  background: #0f5132;
+  padding: 30px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0 0 50% 50%;
+}
+
+.pesticide-detail-hero-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #fff;
+}
+
+.pesticide-detail-content {
+  padding: 20px 15px;
+}
+
+.pesticide-detail-crop-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0f5132;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.pesticide-product-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.pesticide-product-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  display: flex;
+  gap: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  border: 1px solid #f0f0f0;
+}
+
+.pesticide-product-img {
+  width: 70px;
+  height: 70px;
+  border-radius: 10px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.pesticide-product-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.pesticide-product-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: #dc3545;
+  margin: 0 0 4px 0;
+}
+
+.pesticide-product-comp {
+  font-size: 12px;
+  color: #666;
+  margin: 0 0 4px 0;
+}
+
+.pesticide-product-price {
+  font-size: 13px;
+  font-weight: 600;
+  color: #0f5132;
+  margin: 0 0 8px 0;
+}
+
+.pesticide-buy-btn {
+  background: #0f5132;
+  color: #fff;
+  border: none;
+  padding: 6px 18px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  align-self: flex-start;
+}
+
+.pesticide-buy-btn:hover {
+  background: #0d4229;
+}
+
+.pesticide-bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: 480px;
+  width: 100%;
+  background: #fff;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0;
+  border-top: 1px solid #ddd;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.pesticide-nav-item {
+  text-align: center;
+  font-size: 11px;
+  color: #666;
+  cursor: pointer;
+  line-height: 1.4;
+}
+
+.pesticide-nav-item.active {
+  color: #0f5132;
+  font-weight: 600;
+}

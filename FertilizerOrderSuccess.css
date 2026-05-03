@@ -1,0 +1,79 @@
+.fert-succ-bg {
+  min-height: 100vh;
+  background: #f8faf7;
+  max-width: 430px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.fert-succ-header {
+  background: #fff;
+  color: #198d38;
+  width: 100vw;
+  max-width: 430px;
+  display: flex;
+  align-items: center;
+  border-radius: 0 0 18px 18px;
+  min-height: 56px;
+}
+.fert-succ-header-title {
+  flex: 1;
+  width: 100vw;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+.fert-succ-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 49px;
+  width: 95vw;
+  max-width: 390px;
+}
+.fert-succ-bag {
+  margin-bottom: 16px;
+  margin-top: 13px;
+}
+.fert-succ-msg {
+  font-size: 23px;
+  font-weight: 900;
+  margin-bottom: 14px;
+  color: #176b29;
+  text-align: center;
+}
+.fert-succ-note {
+  font-size: 16.3px;
+  margin-bottom: 23px;
+  color: #575a58;
+  text-align: center;
+}
+.fert-succ-done-btn {
+  background: #198d38;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 20px 0;
+  font-size: 18.5px;
+  font-weight: 700;
+  width: 100%;
+  max-width: 320px;
+  margin-top: 11px;
+  cursor: pointer;
+  text-align: center;
+}
+.fert-nav-light {
+  margin-top: auto;
+  margin-bottom: 1px;
+  padding: 0 35px 11px 35px;
+  width: 100vw;
+  max-width: 330px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 27px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 8px 30px #197a3812;
+}

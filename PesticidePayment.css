@@ -1,0 +1,228 @@
+.pesticide-payment-container {
+  min-height: 100vh;
+  max-width: 480px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 15px;
+  padding-bottom: 70px;
+  box-sizing: border-box;
+}
+
+.pesticide-payment-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.pesticide-payment-back {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 0;
+  color: #333;
+}
+
+.pesticide-payment-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.pesticide-payment-progress {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.pesticide-progress-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.pesticide-step-circle {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: #e0e0e0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.pesticide-progress-step.completed .pesticide-step-circle {
+  background: #0f5132;
+  color: #fff;
+}
+
+.pesticide-progress-step.active .pesticide-step-circle {
+  background: #0f5132;
+  color: #fff;
+}
+
+.pesticide-step-label {
+  font-size: 10px;
+  color: #666;
+  margin: 0;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.pesticide-progress-line {
+  width: 50px;
+  height: 2px;
+  background: #e0e0e0;
+  margin: 0 8px;
+}
+
+.pesticide-payment-methods {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+.pesticide-payment-method {
+  flex: 1;
+  background: #fff;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  padding: 12px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-height: 70px;
+}
+
+.pesticide-payment-method:hover {
+  border-color: #0f5132;
+  background: rgba(15, 81, 50, 0.02);
+}
+
+.pesticide-payment-logo {
+  width: 50px;
+  height: 30px;
+  object-fit: contain;
+}
+
+.pesticide-card-preview {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.pesticide-card-image {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 12px;
+}
+
+.pesticide-card-form {
+  background: #fff;
+  padding: 18px;
+  border-radius: 12px;
+  border: 1px solid #f0f0f0;
+}
+
+.pesticide-form-group {
+  margin-bottom: 15px;
+}
+
+.pesticide-form-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.pesticide-label-icon {
+  font-size: 16px;
+}
+
+.pesticide-form-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.pesticide-form-input:focus {
+  border-color: #0f5132;
+}
+
+.pesticide-form-row {
+  display: flex;
+  gap: 12px;
+}
+
+.pesticide-expiry-inputs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pesticide-form-input-small {
+  width: 55px;
+  padding: 10px 8px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.pesticide-form-input-small:focus {
+  border-color: #0f5132;
+}
+
+.pesticide-save-card {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.pesticide-checkbox {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.pesticide-save-label {
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.pesticide-submit-payment {
+  width: 100%;
+  background: #0f5132;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.pesticide-submit-payment:hover {
+  background: #0d4229;
+}

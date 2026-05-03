@@ -1,0 +1,144 @@
+.fert-detail-bg {
+  min-height: 100vh;
+  background: #f8faf7;
+  max-width: 430px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.fert-detail-header {
+  background: #198d38;
+  width: 100vw;
+  max-width: 430px;
+  border-radius: 0 0 18px 18px;
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+}
+.fert-detail-back {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 27px;
+  width: 47px;
+  height: 47px;
+  border-radius: 50%;
+  margin-left: 9px;
+  margin-right: 6px;
+  cursor: pointer;
+}
+.fert-detail-header-title {
+  flex: 1;
+  text-align: center;
+  font-size: 23px;
+  font-weight: 700;
+  color: #fff;
+  margin-right: 31px;
+  letter-spacing: 0.01em;
+}
+.fert-detail-crop-hero {
+  width: 100vw;
+  max-width: 430px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px 0 10px 0;
+}
+.fert-detail-crop-hero img {
+  width: 115px;
+  height: 115px;
+  object-fit: cover;
+  border-radius: 54%;
+  border: 4.5px solid #198d38;
+  background: #fff;
+}
+.fert-status-note {
+  text-align: center;
+  padding: 7px 0 17px 0;
+  font-size: 15.8px;
+  color: #495e35;
+  background: #f1f7eb;
+  margin: 0 auto 12px auto;
+  border-radius: 6px;
+  width: 87vw;
+  max-width: 339px;
+}
+.fert-recomm-label {
+  font-size: 17.3px;
+  font-weight: 700;
+  margin: 12px 0 12px 0;
+  color: #1e4c1a;
+  text-align: center;
+}
+.fert-product-list {
+  width: 92vw;
+  max-width: 375px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.fert-product-card {
+  background: #fff;
+  border-radius: 17px;
+  box-shadow: 0 2px 14px #b9e2b924;
+  display: flex;
+  align-items: center;
+  padding: 16px 13px 15px 9px;
+  border: 1.3px solid #e4f7e4;
+  width: 99%;
+  max-width: 335px;
+  gap: 12px;
+}
+.fert-product-card img {
+  width: 53px;
+  height: 53px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.fert-product-info {
+  flex: 1;
+  margin-left: 14px;
+}
+.fert-name {
+  font-weight: 700;
+  font-size: 16.6px;
+  margin-bottom: 1.5px;
+  color: #2c671f;
+}
+.fert-details {
+  font-weight: 600;
+  font-size: 14.2px;
+  margin-bottom: 3px;
+  color: #588d47;
+}
+.fert-price {
+  font-size: 14.7px;
+  font-weight: 700;
+  color: #198d38;
+}
+.fert-buy-btn {
+  background: #198d38;
+  color: #fff;
+  border: none;
+  border-radius: 9px;
+  padding: 8px 18px;
+  font-size: 15.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.fert-nav-light {
+  margin-top: auto;
+  margin-bottom: 3px;
+  padding: 0 35px 7px 35px;
+  width: 100vw;
+  max-width: 330px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 27px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 8px 30px #197a3812;
+}

@@ -1,0 +1,139 @@
+.fert-pay-bg {
+  min-height: 100vh;
+  background: #f8faf7;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 430px;
+  margin: auto;
+}
+.fert-pay-header {
+  background: #198d38;
+  width: 100vw;
+  max-width: 430px;
+  border-radius: 0 0 18px 18px;
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+}
+.fert-pay-back {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 27px;
+  width: 43px;
+  height: 43px;
+  border-radius: 50%;
+  margin-left: 9px;
+  margin-right: 6px;
+  cursor: pointer;
+}
+.fert-pay-header-title {
+  flex: 1;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  margin-right: 34px;
+  letter-spacing: 0.01em;
+}
+.fert-pay-options {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 87vw;
+  max-width: 340px;
+  margin: 34px auto 18px auto;
+}
+.fert-pay-method {
+  padding: 18px 32px;
+  font-size: 18px;
+  font-weight: 700;
+  border-radius: 14px;
+  background: #fff;
+  color: #198d38;
+  border: 2px solid #19a538;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  cursor: pointer;
+  transition: background 0.14s, color 0.14s;
+  justify-content: center;
+}
+.fert-pay-method.selected, .fert-pay-method:focus {
+  background: #198d38;
+  color: #fff;
+  border-color: #21b14f;
+}
+.pay-icon {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  background: none;
+}
+.fert-pay-cardfields, .fert-pay-netbank-box {
+  width: 100vw;
+  max-width: 360px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.fert-pay-card-demo {
+  background: linear-gradient(135deg, #8ae1b7 80%, #232323 90%);
+  width: 94%;
+  height: 58px;
+  border-radius: 17px;
+  margin: 9px auto 18px auto;
+}
+.fert-pay-input {
+  width: 100%;
+  margin: 7px 0;
+  padding: 14px 13px;
+  border-radius: 10px;
+  border: 1.3px solid #b9e2b9;
+  font-size: 16px;
+  background: #fff;
+}
+.fert-pay-save-row {
+  margin: 11px 0 7px 2px;
+  font-size: 15.3px;
+  color: #355a30;
+  width: 95%;
+  display: flex;
+  align-items: center;
+}
+.fert-pay-save-row input[type="checkbox"] {
+  margin-right: 8px;
+  width: 19px;
+  height: 19px;
+}
+.fert-pay-btn {
+  background: #198d38;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 17px 0;
+  font-size: 18px;
+  font-weight: 700;
+  width: 100%;
+  margin: 15px 0 7px 0;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.fert-pay-btn:hover {
+  background: #145d26;
+}
+.fert-nav-light {
+  margin-top: auto;
+  margin-bottom: 15px;
+  padding: 0 35px 7px 35px;
+  width: 100vw;
+  max-width: 320px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 27px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 8px 30px #197a3812;
+}

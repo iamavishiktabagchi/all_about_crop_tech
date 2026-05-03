@@ -1,0 +1,84 @@
+.review-modal-overlay {
+  position: fixed;
+  z-index: 1000;
+  left: 0; top: 0;
+  width: 100vw; height: 100vh;
+  background: rgba(24, 27, 31, 0.30);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.review-modal {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px #0003;
+  padding: 29px 30px 22px 30px;
+  width: 330px;
+  max-width: 90vw;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.review-modal-close {
+  position: absolute;
+  right: 17px; top: 13px;
+  background: none;
+  border: none;
+  font-size: 25px;
+  color: #444;
+  cursor: pointer;
+}
+.review-modal-title {
+  font-size: 1.22rem;
+  color: #21863d;
+  margin-bottom: 17px;
+  margin-top: 0;
+  font-weight: 600;
+  text-align: center;
+}
+.review-stars-box {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 13px;
+  justify-content: center;
+}
+.review-star {
+  font-size: 26px;
+  color: #c8c7c7;
+  cursor: pointer;
+  transition: color .13s;
+  user-select: none;
+}
+.review-star.active {
+  color: #ffc800;
+}
+.review-modal-textarea {
+  width: 100%;
+  font-size: 15px;
+  padding: 9px;
+  min-height: 60px;
+  border-radius: 8px;
+  border: 1.5px solid #e4e4e4;
+  margin-bottom: 20px;
+  resize: vertical;
+  margin-top: 5px;
+}
+.review-modal-submit {
+  width: 100%;
+  background: #18ad2c;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 11px 0;
+  cursor: pointer;
+  box-shadow: 0 1px 8px #18ad2c15;
+  transition: background 0.13s;
+}
+.review-modal-submit:disabled {
+  opacity: 0.6;
+  filter: grayscale(0.3);
+  cursor: not-allowed;
+}

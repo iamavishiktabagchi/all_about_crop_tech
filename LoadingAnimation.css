@@ -1,0 +1,82 @@
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #ffffff;
+  color: #333333;
+  text-align: center;
+}
+
+.logo-image {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 20px;
+  border-radius: 20px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.logo h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: #2d5016; /* Green color for agriculture theme */
+}
+
+.logo p {
+  font-size: 1rem;
+  color: #666666;
+  margin-bottom: 40px;
+}
+
+.progress-bar {
+  width: 200px;
+  height: 6px;
+  background: #e9ecef;
+  border-radius: 3px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #28a745; /* Green progress bar for agriculture theme */
+  transition: width 0.3s ease;
+  border-radius: 3px;
+}
+
+.progress-text {
+  font-size: 0.9rem;
+  color: #666666;
+}
+
+/* Responsive design */
+@media (max-width: 480px) {
+  .logo-image {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .logo h1 {
+    font-size: 2rem;
+  }
+  
+  .logo p {
+    font-size: 0.9rem;
+  }
+  
+  .progress-bar {
+    width: 180px;
+  }
+}
